@@ -18,7 +18,6 @@
 
 <p align="center">
   <a href="docs/architecture.md">Explore the architecture</a>
-  &nbsp;&middot;&nbsp;
 </p>
 
 ---
