@@ -17,8 +17,6 @@
 </p>
 
 <p align="center">
-  <a href="https://d4tr3s14.github.io/api-testing-framework/">View the Allure report</a>
-  &nbsp;&middot;&nbsp;
   <a href="docs/architecture.md">Explore the architecture</a>
   &nbsp;&middot;&nbsp;
   <a href="docs/GUIA.md">Read the Spanish getting-started guide</a>
