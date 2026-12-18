@@ -19,7 +19,6 @@
 <p align="center">
   <a href="docs/architecture.md">Explore the architecture</a>
   &nbsp;&middot;&nbsp;
-  <a href="docs/GUIA.md">Read the Spanish getting-started guide</a>
 </p>
 
 ---
