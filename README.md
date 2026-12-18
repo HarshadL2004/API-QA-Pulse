@@ -178,7 +178,7 @@ Pages.
 ## Project layout
 
 ```text
-api-testing-framework/
+API QA Pulse/
 ├── app/
 │   ├── main.py                 # FastAPI routes, auth, and Swagger UI setup
 │   ├── data.py                 # Synthetic customers and balances
