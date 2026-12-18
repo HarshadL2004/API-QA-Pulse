@@ -1,0 +1,89 @@
+body {
+  background: #f3f6fb;
+  color: #172033;
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+.docs-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px max(24px, calc((100% - 1180px) / 2));
+  background: linear-gradient(115deg, #10213a, #174b75);
+  box-shadow: 0 4px 16px rgb(16 33 58 / 16%);
+  color: #fff;
+}
+
+.docs-brand-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: 12px;
+  background: rgb(255 255 255 / 12%);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.docs-brand strong,
+.docs-brand small {
+  display: block;
+}
+
+.docs-brand strong {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.docs-brand small {
+  margin-top: 3px;
+  color: #d7e8f7;
+  font-size: 12px;
+}
+
+.swagger-ui .wrapper {
+  max-width: 1180px;
+  padding: 0 24px;
+}
+
+.swagger-ui .info {
+  margin: 32px 0 24px;
+}
+
+.swagger-ui .info .title {
+  color: #10213a;
+  font-size: 30px;
+}
+
+.swagger-ui .scheme-container {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgb(16 33 58 / 6%);
+}
+
+.swagger-ui .opblock {
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgb(16 33 58 / 5%);
+}
+
+.swagger-ui .opblock .opblock-summary {
+  padding: 10px 14px;
+}
+
+.swagger-ui .btn {
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .swagger-ui .wrapper {
+    padding: 0 12px;
+  }
+
+  .swagger-ui .info .title {
+    font-size: 24px;
+  }
+}
