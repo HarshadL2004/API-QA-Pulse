@@ -217,6 +217,4 @@ API QA Pulse complements
 which tests the same fictional Veridian platform at the data-warehouse layer.
 Together, they demonstrate API-level and data-level quality checks.
 
-## License
 
-This project is released under the [MIT License](LICENSE).
